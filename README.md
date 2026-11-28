@@ -1,12 +1,14 @@
-## Hi there 👋
 
 <h1 align="center">Hi 👋, I'm José Francisco Martínez</h1>
 
 <h3 align="center">Computer Systems Engineer | Software Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jos%C3%A9-francisco-mart%C3%ADnez-tapia-66567a2a6/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/jos%C3%A9-francisco-mart%C3%ADnez-tapia-66567a2a6/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/frank-merti">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -20,16 +22,21 @@
 
 ### 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,react,nodejs,git,github" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,react,nodejs,git,github,html,css" />
 </p>
 
 ---
 
-### 📫 Connect with me
+### 📊 GitHub Statistics
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/jos%C3%A9-francisco-mart%C3%ADnez-tapia-66567a2a6/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-My%20Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=frank-merti&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frank-merti&stats_format=bytes&theme=tokyonight"/> 
+  
+</p>
+
+
