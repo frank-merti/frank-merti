@@ -1,16 +1,35 @@
 ## Hi there 👋
 
-<!--
-**frank-merti/frank-merti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm José Francisco Martínez</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Computer Systems Engineer | Software Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/jos%C3%A9-francisco-mart%C3%ADnez-tapia-66567a2a6/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Systems Engineer from Toluca, Estado de México.
+- 💻 Interested in Software Development and Web Technologies.
+- 🚀 Always learning and improving my programming skills.
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,react,nodejs,git,github" />
+</p>
+
+---
+
+### 📫 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/jos%C3%A9-francisco-mart%C3%ADnez-tapia-66567a2a6/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-My%20Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+</p>
